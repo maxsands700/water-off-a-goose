@@ -1,0 +1,52 @@
+---
+const steps = [
+	{
+		n: '01',
+		title: 'Reach out',
+		body: 'Send a quick hello. We’ll have a relaxed chat about what’s on your mind and what you’re hoping for — no commitment.',
+	},
+	{
+		n: '02',
+		title: 'Find your flow',
+		body: 'We meet, we write. With gentle prompts and zero pressure, you’ll start letting the words — and the weight — roll off.',
+	},
+	{
+		n: '03',
+		title: 'Keep going',
+		body: 'Leave with simple practices you can carry anywhere. Come back when you like; the page is always here for you.',
+	},
+];
+---
+
+<section id="how" class="relative overflow-hidden bg-sky-soft/50 py-20 sm:py-28">
+	<img
+		src="/geese-in-flight.jpg"
+		alt=""
+		aria-hidden="true"
+		class="pointer-events-none absolute right-0 top-6 hidden w-80 opacity-20 lg:block"
+		width="320"
+		height="213"
+	/>
+
+	<div class="relative mx-auto max-w-6xl px-5">
+		<div class="mx-auto max-w-2xl text-center">
+			<p class="font-hand text-2xl font-semibold text-sky">Easy as can be</p>
+			<h2 class="mt-1 text-3xl font-bold text-ink sm:text-4xl">How it works</h2>
+			<p class="mt-4 font-body text-base text-ink-soft sm:text-lg">
+				Three light steps from "I’m not sure where to start" to "I can’t wait to write again."
+			</p>
+		</div>
+
+		<div class="mt-12 grid gap-6 md:grid-cols-3">
+			{
+				steps.map((step) => (
+					<div class="relative rounded-3xl border border-white bg-white/80 p-8 backdrop-blur-sm">
+						<span class="font-hand text-5xl font-bold text-peach/70">{step.n}</span>
+						<h3 class="mt-2 text-xl font-bold text-ink">{step.title}</h3>
+						<p class="mt-3 font-body text-sm leading-relaxed text-ink-soft">{step.body}</p>
+					</div>
+				))
+			}
+		</div>
+	</div>
+</section>

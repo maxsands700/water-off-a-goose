@@ -1,0 +1,61 @@
+---
+const services = [
+	{
+		emoji: '🪶',
+		title: 'One-on-One Sessions',
+		body: 'Private, guided writing time built around whatever you’re carrying right now. Just you, your facilitator, and a fresh page.',
+		tint: 'bg-peach-soft/30',
+	},
+	{
+		emoji: '📓',
+		title: 'Guided Journaling',
+		body: 'Take-home prompts and gentle structure to keep the words flowing between sessions — at your kitchen table or in the park.',
+		tint: 'bg-sun/25',
+	},
+	{
+		emoji: '🌿',
+		title: 'Group Workshops',
+		body: 'Small, friendly circles where we write side by side, share if we like, and discover we’re never quite as alone as we thought.',
+		tint: 'bg-sage/30',
+	},
+	{
+		emoji: '💌',
+		title: 'Letter Writing',
+		body: 'Unsent letters to your past, your future, or someone you miss — a tender way to say the things that need saying.',
+		tint: 'bg-sky-soft/60',
+	},
+];
+---
+
+<section id="services" class="relative bg-cream-deep py-20 sm:py-28">
+	<div class="mx-auto max-w-6xl px-5">
+		<div class="mx-auto max-w-2xl text-center">
+			<p class="font-hand text-2xl font-semibold text-peach">Ways to write with us</p>
+			<h2 class="mt-1 text-3xl font-bold text-ink sm:text-4xl">
+				Find the flow that fits you
+			</h2>
+			<p class="mt-4 font-body text-base text-ink-soft sm:text-lg">
+				Every offering is relaxed, pressure-free, and shaped around you. Mix and match —
+				there’s no wrong way to begin.
+			</p>
+		</div>
+
+		<div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+			{
+				services.map((s) => (
+					<article
+						class="group flex flex-col rounded-3xl border border-white bg-white p-7 shadow-sm transition-transform hover:-translate-y-1 hover:shadow-lg"
+					>
+						<span
+							class={`mb-5 flex h-14 w-14 items-center justify-center rounded-2xl text-3xl ${s.tint}`}
+						>
+							{s.emoji}
+						</span>
+						<h3 class="text-xl font-bold text-ink">{s.title}</h3>
+						<p class="mt-3 font-body text-sm leading-relaxed text-ink-soft">{s.body}</p>
+					</article>
+				))
+			}
+		</div>
+	</div>
+</section>

@@ -1,0 +1,54 @@
+---
+const email = 'hello@wateroffagoose.com';
+const phone = '(555) 012-3456';
+---
+
+<section id="contact" class="relative overflow-hidden bg-cream-deep py-20 sm:py-28">
+	<div class="absolute -left-12 bottom-0 h-64 w-64 rounded-full bg-sun/20 blur-3xl"></div>
+	<div class="absolute -right-12 top-0 h-64 w-64 rounded-full bg-sky/30 blur-3xl"></div>
+
+	<div class="relative mx-auto max-w-3xl px-5 text-center">
+		<img
+			src="/goose-mascot.png"
+			alt=""
+			aria-hidden="true"
+			class="animate-float mx-auto h-24 w-24 object-contain"
+			width="96"
+			height="96"
+		/>
+		<p class="mt-2 font-hand text-2xl font-semibold text-peach">Ready when you are</p>
+		<h2 class="mt-1 text-3xl font-bold text-ink sm:text-4xl">
+			Let’s get the first words flowing
+		</h2>
+		<p class="mx-auto mt-4 max-w-xl font-body text-base text-ink-soft sm:text-lg">
+			No pressure, no perfect time. Send a note and we’ll find a moment that feels easy.
+			Your page is waiting.
+		</p>
+
+		<div class="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
+			<a
+				href={`mailto:${email}?subject=Hello%20from%20your%20website`}
+				class="w-full rounded-full bg-peach px-8 py-3.5 font-semibold text-white shadow-md transition-transform hover:-translate-y-0.5 hover:bg-peach/90 sm:w-auto"
+			>
+				Email us a hello
+			</a>
+			<a
+				href={`tel:${phone.replace(/[^0-9]/g, '')}`}
+				class="w-full rounded-full border-2 border-ink/15 bg-white px-8 py-3.5 font-semibold text-ink transition-colors hover:border-peach/40 hover:text-peach sm:w-auto"
+			>
+				Call {phone}
+			</a>
+		</div>
+
+		<div class="mt-10 flex flex-col items-center justify-center gap-2 font-body text-sm text-ink-soft sm:flex-row sm:gap-8">
+			<p>
+				<span class="font-semibold text-ink">Email</span> ·
+				<a href={`mailto:${email}`} class="hover:text-peach">{email}</a>
+			</p>
+			<p>
+				<span class="font-semibold text-ink">Find us</span> · your local studio,
+				by the water
+			</p>
+		</div>
+	</div>
+</section>

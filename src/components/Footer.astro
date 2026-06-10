@@ -1,0 +1,50 @@
+---
+const year = new Date().getFullYear();
+const links = [
+	{ href: '#about', label: 'About' },
+	{ href: '#services', label: 'Services' },
+	{ href: '#how', label: 'How It Works' },
+	{ href: '#contact', label: 'Contact' },
+];
+---
+
+<footer class="bg-ink py-12 text-cream">
+	<div class="mx-auto max-w-6xl px-5">
+		<div class="flex flex-col items-center justify-between gap-6 sm:flex-row">
+			<a href="#top" class="flex items-center gap-2">
+				<img
+					src="/goose-mascot.png"
+					alt="Water Off a Goose mascot"
+					class="h-10 w-10 object-contain"
+					width="40"
+					height="40"
+				/>
+				<span class="font-hand text-2xl font-bold">Water Off a Goose</span>
+			</a>
+
+			<ul class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
+				{
+					links.map((link) => (
+						<li>
+							<a
+								href={link.href}
+								class="font-body text-sm text-cream/80 transition-colors hover:text-sun"
+							>
+								{link.label}
+							</a>
+						</li>
+					))
+				}
+			</ul>
+		</div>
+
+		<div
+			class="mt-8 flex flex-col items-center justify-between gap-2 border-t border-white/10 pt-6 text-center sm:flex-row sm:text-left"
+		>
+			<p class="font-hand text-xl text-sun">Let it roll right off your back.</p>
+			<p class="font-body text-xs text-cream/60">
+				© {year} Water Off a Goose · Writing Therapy
+			</p>
+		</div>
+	</div>
+</footer>
